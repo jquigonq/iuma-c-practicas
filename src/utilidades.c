@@ -5,7 +5,7 @@ double media(int notas[], int n) {
     for (int i = 0; i < n; i++) {
         suma += notas[i];
     }
-    return (double) suma / n;
+    return suma / n;
 }
 
 int maximo(int v[], int n) {
